@@ -26,8 +26,8 @@ public final class KoviClickGui extends Screen {
                     new ModuleEntry(null, "Tracers", "Lines to players in the world", false)
             }),
             new Category("PLAYER", "Player", new ModuleEntry[]{
-                    new ModuleEntry(null, "Auto Totem", "Automatically equips a totem", false),
-                    new ModuleEntry(null, "Chest Stealer", "Moves chest contents to inventory", false)
+                    new ModuleEntry("autototem", "Auto Totem", "Automatically equips a totem", true),
+                    new ModuleEntry("cheststealer", "Chest Stealer", "Moves chest contents to inventory", true)
             }),
             new Category("MISC", "Miscellaneous", new ModuleEntry[]{
                     new ModuleEntry(null, "Fast Place", "Reduces placement delay", false),
