@@ -23,7 +23,7 @@ public final class KoviClickGui extends Screen {
             new Category("RENDER", "Render", new ModuleEntry[]{
                     new ModuleEntry("esp", "Player ESP", "Highlights other players", true),
                     new ModuleEntry("fullbright", "Fullbright", "Sets the game brightness to maximum", true),
-                    new ModuleEntry(null, "Tracers", "Lines to players in the world", false)
+                    new ModuleEntry("tracers", "Tracers", "Draws lines to other players", true)
             }),
             new Category("PLAYER", "Player", new ModuleEntry[]{
                     new ModuleEntry("autototem", "Auto Totem", "Automatically equips a totem", true),
