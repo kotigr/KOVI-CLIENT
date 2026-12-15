@@ -30,6 +30,7 @@ public final class KoviClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
+            KoviModules.onTick(client);
             while (OPEN_GUI.consumeClick()) {
                 if (client.screen instanceof KoviClickGui) {
                     client.setScreen(null);
