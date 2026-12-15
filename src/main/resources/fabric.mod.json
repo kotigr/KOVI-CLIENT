@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "kovi",
+  "version": "${version}",
+  "name": "KOVI CLIENT",
+  "description": "A custom client-side Fabric project with a glass-inspired ClickGUI.",
+  "authors": ["KOVI"],
+  "contact": {
+    "sources": "https://github.com/kotigr/KOVI-CLIENT"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.kovi.client.KoviClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
