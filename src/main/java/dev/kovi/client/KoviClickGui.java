@@ -2,6 +2,7 @@ package dev.kovi.client;
 
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
 
 public final class KoviClickGui extends Screen {
@@ -58,8 +59,10 @@ public final class KoviClickGui extends Screen {
     }
 
     @Override
-    public boolean mouseClicked(double mouseX, double mouseY, int button) {
-        if (button == 0) {
+    public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
+        double mouseX = event.x();
+        double mouseY = event.y();
+        if (event.button() == 0) {
             int left = (this.width - PANEL_WIDTH) / 2;
             int top = (this.height - PANEL_HEIGHT) / 2;
             int cardLeft = left + 130;
@@ -78,7 +81,7 @@ public final class KoviClickGui extends Screen {
                 }
             }
         }
-        return super.mouseClicked(mouseX, mouseY, button);
+        return super.mouseClicked(event, doubleClick);
     }
 
     @Override
