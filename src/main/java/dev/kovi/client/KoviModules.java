@@ -23,6 +23,7 @@ public final class KoviModules {
     public static boolean speed = false;
 
     public static boolean playerEsp = false;
+    public static boolean tracers = false;
     public static boolean fullbright = false;
     public static boolean autoTotem = false;
     public static boolean chestStealer = false;
@@ -194,6 +195,7 @@ public final class KoviModules {
             case "sprint" -> sprint;
             case "speed" -> speed;
             case "esp" -> playerEsp;
+            case "tracers" -> tracers;
             case "fullbright" -> fullbright;
             case "autototem" -> autoTotem;
             case "cheststealer" -> chestStealer;
@@ -212,6 +214,7 @@ public final class KoviModules {
             case "sprint" -> sprint = !sprint;
             case "speed" -> speed = !speed;
             case "esp" -> playerEsp = !playerEsp;
+            case "tracers" -> tracers = !tracers;
             case "fullbright" -> fullbright = !fullbright;
             case "autototem" -> autoTotem = !autoTotem;
             case "cheststealer" -> chestStealer = !chestStealer;
