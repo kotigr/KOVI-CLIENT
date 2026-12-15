@@ -1,8 +1,8 @@
 package dev.kovi.client;
 
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.screens.inventory.ChestScreen;
 import net.minecraft.world.inventory.ClickType;
+import net.minecraft.world.inventory.ChestMenu;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.Entity;
@@ -74,7 +74,7 @@ public final class KoviModules {
             equipTotem(client);
         }
 
-        if (chestStealer && client.screen instanceof ChestScreen) {
+        if (chestStealer && client.player.containerMenu instanceof ChestMenu) {
             stealChestItems(client);
         }
 
