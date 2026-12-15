@@ -59,7 +59,7 @@ public final class KoviModules {
             }
         }
 
-        if (sprint && client.player.zza > 0.0F && !client.player.isCrouching()) {
+        if (sprint && client.player.input.hasForwardImpulse() && !client.player.isCrouching()) {
             client.player.setSprinting(true);
         }
 
